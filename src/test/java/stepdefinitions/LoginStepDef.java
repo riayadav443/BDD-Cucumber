@@ -89,6 +89,7 @@ public class LoginStepDef {
 //        );
 
         profile = new ProfilePage(driver);
+        System.out.println("Sample commit");
 
         String text = profile.getUserNameText();
         // How we verify actual condition
